@@ -1,0 +1,35 @@
+h1{
+
+  font-family: "Kablammo", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:"MORF" 0;
+  color: #FDF5AA;  
+  text-align: center;
+}
+p{
+
+  font-family: "Bagel Fat One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    color: #FB9E3A;
+    text-align: center;
+
+}
+body{
+    margin-top: 100px;
+    background-color: #58A0C8
+
+;
+}
+.container{
+     display: flex;
+     gap: 49px;
+     justify-content: center;
+     align-items: center;
+}
+footer{
+    margin-top: 150px;
+    text-align: center;
+}
